@@ -1,0 +1,39 @@
+/* OSHUN COFFEE SHOP · sistema de diseño web compartido v1.0 */
+@font-face{font-family:'Bricolage Grotesque';src:url(../fonts/bricolage-grotesque-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Bricolage Grotesque';src:url(../fonts/bricolage-grotesque-latin-800-normal.woff2) format('woff2');font-weight:800;font-display:swap}
+@font-face{font-family:'Manrope';src:url(../fonts/manrope-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Manrope';src:url(../fonts/manrope-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Manrope';src:url(../fonts/manrope-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Manrope';src:url(../fonts/manrope-latin-800-normal.woff2) format('woff2');font-weight:800;font-display:swap}
+:root{
+  --cafe:#321E13;--cafe-2:#4A3526;--crema:#FEF9EE;--miel:#D9A441;--laton:#B08433;--teja:#A4472B;--terrazo:#EDE3D3;--hoja:#56703F;
+  --line:#E6DCCB;--muted:#6B5A4C;--card:#FFFBF3;--ok:#56703F;--warn:#B08433;--bad:#A4472B;
+  --r:14px;--r-sm:8px;--shadow:0 10px 30px rgba(50,30,19,.10);
+  --f-head:'Bricolage Grotesque',system-ui,sans-serif;--f-body:Manrope,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f-body);color:var(--cafe);background:var(--crema);line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--f-head);font-weight:800;line-height:1.03;letter-spacing:-.01em;margin:.15em 0 .4em}
+h1{font-size:clamp(42px,7.5vw,92px)}h2{font-size:clamp(32px,4.8vw,56px)}h3{font-size:clamp(20px,2.2vw,26px)}
+p{margin:0 0 1em}
+.kick{font-weight:800;letter-spacing:.26em;text-transform:uppercase;font-size:12.5px;color:var(--teja)}
+.muted{color:var(--muted)}.small{font-size:14px}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:88px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--cafe);color:var(--crema);padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:800;font-size:15px;border:2px solid var(--cafe);cursor:pointer;font-family:var(--f-body);transition:transform .15s ease,background .15s}
+.btn:hover{transform:translateY(-1px)}.btn:active{transform:translateY(0)}
+.btn.ghost{background:transparent;color:var(--cafe)}.btn.light{background:var(--crema);color:var(--cafe);border-color:var(--crema)}
+.btn.miel{background:var(--miel);color:var(--cafe);border-color:var(--miel)}.btn.teja{background:var(--teja);border-color:var(--teja)}
+.btn.sm{padding:9px 16px;font-size:14px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:14px;cursor:pointer;font-family:var(--f-body);color:var(--cafe)}
+.chip[aria-pressed=true]{background:var(--cafe);color:var(--crema);border-color:var(--cafe)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.demo-bar{background:var(--teja);color:var(--crema);text-align:center;font-size:13px;padding:7px 16px;font-weight:600}
+.pend{background:#FFF1C7;padding:0 4px;border-radius:3px}
+input,select,textarea{font:inherit;padding:12px 14px;border-radius:10px;border:1.5px solid #CDBFA6;background:#fff;color:var(--cafe);width:100%}
+label{font-weight:700;font-size:14px;display:block;margin-bottom:6px}
+:focus-visible{outline:3px solid var(--teja);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
